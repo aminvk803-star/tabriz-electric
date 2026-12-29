@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>فاکتور فروش - تبریز الکتریک</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;900&display=swap');
+*{box-sizing:border-box}
+body{font-family:Vazirmatn,Tahoma,sans-serif;background:#eef1f4;margin:0;padding:16px;color:#1e2430}
+.toolbar{max-width:950px;margin:0 auto 14px;display:flex;gap:8px;justify-content:flex-end;flex-wrap:wrap}
+button{font-family:inherit;font-size:14px;padding:10px 16px;border:0;border-radius:8px;cursor:pointer;font-weight:700}
+#add{background:#2563eb;color:white}#print{background:#16a34a;color:white}#reset{background:#dc2626;color:white}
+.sheet{max-width:950px;margin:auto;background:white;border:2px solid #1e2430;border-radius:10px;padding:22px}
+.header{display:flex;align-items:center;justify-content:space-between;border-bottom:3px solid #1e2430;padding-bottom:12px;margin-bottom:16px;gap:8px}
+.header h1{margin:0;font-size:25px}.header h2{margin:4px 0 0;font-size:15px;font-weight:500;color:#444}
+.field{display:flex;align-items:center;gap:6px;min-width:0}.field label{font-weight:700;white-space:nowrap;font-size:13px}
+input{font-family:inherit;font-size:14px;padding:6px;border:1px solid #b8c0cc;border-radius:5px;min-width:0;width:100%}
+.headfield{width:160px}.buyer{margin-bottom:16px}.buyer h3{font-size:15px;border-bottom:1px solid #ddd;padding-bottom:6px}
+.buyergrid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+table{width:100%;border-collapse:collapse;margin-top:8px}th,td{border:1px solid #b8c0cc;padding:6px 3px;text-align:center;font-size:12px}
+th{background:#1e2430;color:#fff}td input{border:0;text-align:center;padding:4px;background:transparent}
+.readonly{background:#f2f4f7;font-weight:700}.del{background:#fee2e2;color:#b91c1c;padding:4px 7px}
+.totalbox{display:flex;justify-content:flex-end;margin-top:12px}.totalbox strong{background:#1e2430;color:white;padding:10px 18px;border-radius:8px}
+.declaration{margin-top:22px;line-height:2;font-size:13px;border-top:1px solid #ddd;padding-top:12px}
+.declaration input{width:150px;border:0;border-bottom:1px dashed #555;border-radius:0;text-align:center}
+.signatures{display:flex;justify-content:space-between;margin-top:42px}.sign{text-align:center;font-weight:700}.line{width:170px;border-top:1px solid #333;margin-top:42px}
+.phone{text-align:center;margin-top:28px;font-weight:700}
+@media(max-width:600px){
+body{padding:5px;overflow-x:hidden}
+.toolbar{gap:5px;margin-bottom:7px;justify-content:stretch}
+.toolbar button{flex:1 1 30%;font-size:11px;padding:9px 4px;white-space:nowrap}
+.sheet{width:100%;max-width:100%;padding:7px;border-width:1px;border-radius:7px;overflow:hidden}
+.header{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1fr);gap:4px;padding-bottom:8px;margin-bottom:10px}
+.header>div:nth-child(2){grid-column:2;grid-row:1}
+.header .headfield{width:100%;display:flex;flex-direction:column;align-items:stretch;gap:2px}
+.header .headfield:first-child{grid-column:3;grid-row:1}
+.header .headfield:last-child{grid-column:1;grid-row:1}
+.header h1{font-size:15px;white-space:nowrap}
+.header h2{font-size:11px}
+.headfield label{font-size:9px}
+.headfield input{width:100%;font-size:10px;padding:5px 2px}
+.buyer{margin-bottom:10px}
+.buyer h3{font-size:13px;margin:8px 0}
+.buyergrid{grid-template-columns:1fr;gap:6px}
+.buyergrid .field{width:100%;gap:5px}
+.buyergrid .field label{font-size:11px;min-width:65px}
+.buyergrid input{font-size:12px;padding:7px 5px}
+table{width:100%;table-layout:fixed;margin-top:6px}
+th,td{font-size:9px;padding:3px 1px;overflow:hidden;word-break:break-word}
+th:nth-child(1),td:nth-child(1){width:6%}
+th:nth-child(2),td:nth-child(2){width:17%}
+th:nth-child(3),td:nth-child(3){width:8%}
+th:nth-child(4),td:nth-child(4){width:12%}
+th:nth-child(5),td:nth-child(5){width:9%}
+th:nth-child(6),td:nth-child(6){width:15%}
+th:nth-child(7),td:nth-child(7){width:19%}
+th:nth-child(8),td:nth-child(8){width:14%}
+td input{width:100%;min-width:0;font-size:9px;padding:3px 0}
+td .del{font-size:9px;padding:4px 2px;width:100%;white-space:nowrap}
+.totalbox strong{font-size:13px;padding:9px 10px}
+.declaration{font-size:10px;line-height:2;margin-top:14px}
+.declaration input{max-width:100px}
+.signatures{margin-top:25px}
+.sign{font-size:11px}
+.line{width:110px}
+.phone{font-size:11px;margin-top:18px}
+}
+@media print{body{background:white;padding:0}.toolbar{display:none}.sheet{border:0}td.readonly{background:white}.del,.delcol{display:none!important}}
+</style>
+</head>
+<body>
+<div class="toolbar"><button id="add">+ افزودن ردیف</button><button id="print">چاپ / خروجی PDF</button><button id="reset">پاک کردن فرم</button></div>
+<main class="sheet">
+<div class="header">
+<div class="headfield field"><label>شماره فاکتور:</label><input id="invoiceNumber"></div>
+<div style="text-align:center"><h1>تبریز الکتریک</h1><h2>فاکتور فروش</h2></div>
+<div class="headfield field"><label>تاریخ:</label><input id="invoiceDate" placeholder="1405/.. /.."></div>
+</div>
+<section class="buyer"><h3>اطلاعات خریدار</h3><div class="buyergrid">
+<div class="field"><label>نام خریدار:</label><input id="buyerName"></div>
+<div class="field"><label>تلفن:</label><input id="buyerPhone"></div>
+<div class="field"><label>آدرس:</label><input id="buyerAddress"></div>
+</div></section>
+<table><thead><tr><th>ردیف</th><th>شرح کالا</th><th>مقدار</th><th>فی (ریال)</th><th>تخفیف٪</th><th>فی با تخفیف</th><th>جمع (ریال)</th><th class="delcol"></th></tr></thead><tbody id="items"></tbody></table>
+<div class="totalbox"><strong>جمع کل: <span id="grand">0</span> ریال</strong></div>
+<div class="declaration">اجناس فاکتور صحیح و سالم به اینجانب آقا/خانم <input id="deliveredTo" placeholder="نام"> تحویل داده شد و تا تسویه حساب نهایی و وصول چک‌ها به‌صورت امانی بوده و عندالمطالبه می‌باشد.</div>
+<div class="signatures"><div class="sign">امضا خریدار<div class="line"></div></div><div class="sign">امضا فروشنده<div class="line"></div></div></div>
+<div class="phone">شماره تماس: 09367535766</div>
+</main>
+<script>
+const body=document.getElementById('items');let serial=0;
+const fmt=n=>Math.round(Number(n)||0).toLocaleString('en-US');
+function sum(){let s=0;body.querySelectorAll('tr').forEach(r=>s+=Number(r.querySelector('.total').dataset.raw||0));document.getElementById('grand').textContent=fmt(s)}
+function calc(r){let q=+r.querySelector('.qty').value||0,p=+r.querySelector('.price').value||0,d=Math.min(100,Math.max(0,+r.querySelector('.discount').value||0));let net=p*(1-d/100),t=net*q;r.querySelector('.net').textContent=fmt(net);r.querySelector('.total').textContent=fmt(t);r.querySelector('.total').dataset.raw=t;sum()}
+function renumber(){[...body.children].forEach((r,i)=>r.querySelector('.num').textContent=i+1)}
+function add(){let r=document.createElement('tr');r.dataset.id=++serial;r.innerHTML='<td class="num readonly"></td><td><input class="desc" aria-label="شرح کالا"></td><td><input class="qty" type="number" min="0" value="0"></td><td><input class="price" type="number" min="0" value="0"></td><td><input class="discount" type="number" min="0" max="100" value="0"></td><td class="net readonly">0</td><td class="total readonly" data-raw="0">0</td><td class="delcol"><button class="del">حذف</button></td>';body.appendChild(r);r.querySelectorAll('.qty,.price,.discount').forEach(x=>x.addEventListener('input',()=>calc(r)));r.querySelector('.del').onclick=()=>{r.remove();renumber();sum()};renumber();calc(r)}
+document.getElementById('add').onclick=add;document.getElementById('print').onclick=()=>window.print();
+document.getElementById('reset').onclick=()=>{if(confirm('همه اطلاعات فرم پاک شود؟')){body.innerHTML='';['buyerName','buyerPhone','buyerAddress','invoiceNumber','invoiceDate','deliveredTo'].forEach(id=>document.getElementById(id).value='');for(let i=0;i<7;i++)add()}};
+document.getElementById('buyerName').addEventListener('input',e=>document.getElementById('deliveredTo').value=e.target.value);
+for(let i=0;i<7;i++)add();
+</script>
+</body></html>
