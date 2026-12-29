@@ -26,7 +26,87 @@ th{background:#1e2430;color:#fff}td input{border:0;text-align:center;padding:4px
 .declaration input{width:150px;border:0;border-bottom:1px dashed #555;border-radius:0;text-align:center}
 .signatures{display:flex;justify-content:space-between;margin-top:42px}.sign{text-align:center;font-weight:700}.line{width:170px;border-top:1px solid #333;margin-top:42px}
 .phone{text-align:center;margin-top:28px;font-weight:700}
-@media(max-width:600px){body{padding:7px}.sheet{padding:10px}.header{gap:4px}.header h1{font-size:18px}.header h2{font-size:12px}.headfield{width:112px}.headfield label{font-size:10px}.buyergrid{grid-template-columns:1fr}.buyergrid .field{width:100%}th,td{font-size:10px;padding:4px 2px}td input{font-size:11px}.declaration{font-size:11px}}
+
+@media (max-width: 900px) {
+  body {
+    padding: 14px;
+  }
+
+  .toolbar {
+    gap: 6px;
+    margin-bottom: 9px;
+  }
+
+  .toolbar button {
+    font-size: 10px;
+    padding: 6px 10px;
+  }
+
+  .sheet {
+    width: 100%;
+    padding: 18px;
+    border-width: 1px;
+  }
+
+  .header {
+    gap: 5px;
+    margin-bottom: 10px;
+    padding-bottom: 8px;
+  }
+
+  .header h1 { font-size: 17px; }
+  .header h2 { font-size: 10px; }
+
+  .headfield { width: 105px; }
+  .headfield label { font-size: 8px; }
+
+  .buyer { margin-bottom: 9px; }
+  .buyer h3 {
+    font-size: 11px;
+    margin: 6px 0;
+  }
+
+  .buyergrid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 5px;
+  }
+
+  .buyergrid .field {
+    flex-direction: row;
+    gap: 2px;
+  }
+
+  .buyergrid label { font-size: 8px; }
+
+  input { font-size: 9px; padding: 3px; }
+
+  table {
+    table-layout: fixed;
+    margin-top: 5px;
+  }
+
+  th, td {
+    font-size: 8px;
+    padding: 3px 2px;
+  }
+
+  td input { font-size: 8px; padding: 1px; }
+
+  .totalbox { margin-top: 8px; }
+  .totalbox strong { font-size: 10px; padding: 7px 10px; }
+
+  .declaration {
+    font-size: 9px;
+    line-height: 1.7;
+    margin-top: 12px;
+    padding-top: 8px;
+  }
+
+  .signatures { margin-top: 22px; }
+  .sign { font-size: 9px; }
+  .line { width: 100px; margin-top: 25px; }
+  .phone { font-size: 9px; margin-top: 14px; }
+}
 @media print{body{background:white;padding:0}.toolbar{display:none}.sheet{border:0}td.readonly{background:white}.del,.delcol{display:none!important}}
 </style>
 </head>
