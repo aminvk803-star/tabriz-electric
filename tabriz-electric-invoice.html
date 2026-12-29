@@ -3,59 +3,297 @@
 <html lang="fa" dir="rtl">
 <head>
 <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>فاکتور فروش - تبریز الکتریک</title>
+
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;900&display=swap');
+
 *{box-sizing:border-box}
-body{font-family:'Vazirmatn',Tahoma,sans-serif;background:#eef1f4;margin:0;padding:20px;color:#1e2430}
-.toolbar{max-width:950px;margin:0 auto 14px;display:flex;gap:10px;justify-content:flex-end}
-.toolbar button{font-family:inherit;font-size:14px;padding:10px 18px;border-radius:8px;border:none;cursor:pointer;font-weight:700}
+
+body{
+font-family:'Vazirmatn',Tahoma,sans-serif;
+background:#eef1f4;
+margin:0;
+padding:20px;
+color:#1e2430;
+}
+
+.toolbar{
+max-width:950px;
+margin:0 auto 14px;
+display:flex;
+gap:10px;
+justify-content:flex-end;
+}
+
+.toolbar button{
+font-family:inherit;
+font-size:14px;
+padding:10px 18px;
+border-radius:8px;
+border:none;
+cursor:pointer;
+font-weight:700;
+}
+
 #addRowBtn{background:#2563eb;color:#fff}
 #printBtn{background:#16a34a;color:#fff}
 #resetBtn{background:#dc2626;color:#fff}
-.sheet{max-width:950px;margin:0 auto;background:#fff;border:2px solid #1e2430;border-radius:10px;padding:24px 28px}
-.header{display:flex;align-items:center;justify-content:space-between;border-bottom:3px solid #1e2430;padding-bottom:12px;margin-bottom:16px;gap:10px}
+
+.sheet{
+max-width:950px;
+margin:0 auto;
+background:#fff;
+border:2px solid #1e2430;
+border-radius:10px;
+padding:24px 28px;
+}
+
+.header{
+display:flex;
+align-items:center;
+justify-content:space-between;
+border-bottom:3px solid #1e2430;
+padding-bottom:12px;
+margin-bottom:16px;
+gap:10px;
+}
+
 .header-side{flex:0 0 auto}
-.header-side .field-row input{max-width:100px;min-width:0;font-size:12px;padding:4px 6px}
+
+.header-side .field-row input{
+max-width:100px;
+min-width:0;
+font-size:12px;
+padding:4px 6px;
+}
+
 .header-side .field-row label{font-size:12px}
-.title-block{text-align:center;flex:1}
-.header h1{margin:0;font-size:26px;font-weight:900;letter-spacing:1px}
-.header h2{margin:4px 0 0;font-size:15px;font-weight:500;color:#444}
+
+.title-block{
+text-align:center;
+flex:1;
+}
+
+.header h1{
+margin:0;
+font-size:26px;
+font-weight:900;
+letter-spacing:1px;
+}
+
+.header h2{
+margin:4px 0 0;
+font-size:15px;
+font-weight:500;
+color:#444;
+}
+
 .top-info{margin-bottom:16px}
-.field-row{display:flex;align-items:center;gap:8px;min-width:0}
-.field-row label{font-weight:700;font-size:14px;white-space:nowrap}
-.field-row input{flex:1;min-width:0;font-family:inherit;font-size:14px;padding:6px 8px;border:1px solid #b8c0cc;border-radius:6px}
-.buyer-box h3{margin:0 0 8px;font-size:15px;font-weight:700;border-bottom:1px solid #d5dae1;padding-bottom:6px}
-.buyer-row{display:flex;gap:16px;flex-wrap:wrap}
-.buyer-row .field-row{flex:1 1 180px;min-width:0}
-table{width:100%;border-collapse:collapse;margin-top:6px}
-th,td{border:1px solid #b8c0cc;padding:6px 4px;text-align:center;font-size:13px}
-th{background:#1e2430;color:#fff;font-weight:700}
-td input{width:100%;border:none;text-align:center;font-family:inherit;font-size:13px;background:transparent}
-td input:focus{background:#eef4ff;outline:none}
-td.readonly{background:#f2f4f7;font-weight:600}
+
+.field-row{
+display:flex;
+align-items:center;
+gap:8px;
+min-width:0;
+}
+
+.field-row label{
+font-weight:700;
+font-size:14px;
+white-space:nowrap;
+}
+
+.field-row input{
+flex:1;
+min-width:0;
+font-family:inherit;
+font-size:14px;
+padding:6px 8px;
+border:1px solid #b8c0cc;
+border-radius:6px;
+}
+
+.buyer-box h3{
+margin:0 0 8px;
+font-size:15px;
+font-weight:700;
+border-bottom:1px solid #d5dae1;
+padding-bottom:6px;
+}
+
+.buyer-row{
+display:flex;
+gap:16px;
+flex-wrap:wrap;
+}
+
+.buyer-row .field-row{
+flex:1 1 180px;
+min-width:0;
+}
+
+table{
+width:100%;
+border-collapse:collapse;
+margin-top:6px;
+}
+
+th,td{
+border:1px solid #b8c0cc;
+padding:6px 4px;
+text-align:center;
+font-size:13px;
+}
+
+th{
+background:#1e2430;
+color:#fff;
+font-weight:700;
+}
+
+td input{
+width:100%;
+border:none;
+text-align:center;
+font-family:inherit;
+font-size:13px;
+background:transparent;
+}
+
+td input:focus{
+background:#eef4ff;
+outline:none;
+}
+
+td.readonly{
+background:#f2f4f7;
+font-weight:600;
+}
+
 .col-desc{width:24%}
 .col-row{width:6%}
 .col-qty,.col-discount{width:9%}
 .col-price,.col-price-disc,.col-total{width:16%}
-.del-btn{background:#fee2e2;color:#b91c1c;border:none;border-radius:5px;cursor:pointer;font-size:12px;padding:3px 6px}
-.grand-total{display:flex;justify-content:flex-end;margin-top:10px}
-.grand-total-box{display:flex;align-items:center;gap:10px;background:#1e2430;color:#fff;padding:10px 20px;border-radius:8px;font-weight:700;font-size:16px}
-.declaration{margin-top:24px;font-size:14px;line-height:2;border-top:1px solid #d5dae1;padding-top:14px}
-.declaration input{font-family:inherit;font-size:14px;border:none;border-bottom:1px dashed #666;text-align:center;padding:0 4px;min-width:140px;background:transparent}
-.signatures{display:flex;justify-content:space-between;margin-top:46px}
-.sign-box{text-align:center;font-weight:700;font-size:14px}
-.sign-line{margin-top:40px;border-top:1px solid #333;width:180px}
-.footer-phone{text-align:center;margin-top:30px;font-weight:700;font-size:15px;letter-spacing:1px}
+
+.del-btn{
+background:#fee2e2;
+color:#b91c1c;
+border:none;
+border-radius:5px;
+cursor:pointer;
+font-size:12px;
+padding:3px 6px;
+}
+
+.grand-total{
+display:flex;
+justify-content:flex-end;
+margin-top:10px;
+}
+
+.grand-total-box{
+display:flex;
+align-items:center;
+gap:10px;
+background:#1e2430;
+color:#fff;
+padding:10px 20px;
+border-radius:8px;
+font-weight:700;
+font-size:16px;
+}
+
+.declaration{
+margin-top:24px;
+font-size:14px;
+line-height:2;
+border-top:1px solid #d5dae1;
+padding-top:14px;
+}
+
+.declaration input{
+font-family:inherit;
+font-size:14px;
+border:none;
+border-bottom:1px dashed #666;
+text-align:center;
+padding:0 4px;
+min-width:140px;
+background:transparent;
+}
+
+.signatures{
+display:flex;
+justify-content:space-between;
+margin-top:46px;
+}
+
+.sign-box{
+text-align:center;
+font-weight:700;
+font-size:14px;
+}
+
+.sign-line{
+margin-top:40px;
+border-top:1px solid #333;
+width:180px;
+}
+
+.footer-phone{
+text-align:center;
+margin-top:30px;
+font-weight:700;
+font-size:15px;
+letter-spacing:1px;
+}
+
 .phone-number{display:inline-block}
-.print-social{display:none;align-items:center;gap:5px;font-size:10px;letter-spacing:0;font-weight:700;white-space:nowrap;color:#222}
-.print-social svg{width:17px;height:17px;display:block}
+
+.print-social{
+display:none;
+align-items:center;
+gap:5px;
+font-size:10px;
+letter-spacing:0;
+font-weight:700;
+white-space:nowrap;
+color:#222;
+direction:ltr;
+}
+
+.print-social img,
+.print-social svg{
+width:18px;
+height:18px;
+display:block;
+object-fit:contain;
+flex-shrink:0;
+}
+
+.print-social .handle{
+direction:ltr;
+unicode-bidi:isolate;
+display:inline-block;
+}
 
 @media print{
-body{background:#fff;padding:0}
+body{
+background:#fff;
+padding:0;
+}
+
 .toolbar{display:none}
-.sheet{border:none;box-shadow:none}
+
+.sheet{
+border:none;
+box-shadow:none;
+}
+
 td.readonly{background:#fff!important}
+
 .del-btn,.col-del{display:none!important}
 
 .footer-phone{
@@ -64,13 +302,32 @@ grid-template-columns:1fr auto 1fr;
 align-items:center;
 direction:ltr;
 }
-.phone-number{grid-column:2;grid-row:1;white-space:nowrap}
-.print-social{display:flex!important;position:static!important;transform:none!important}
-.print-social.rubika{grid-column:1;grid-row:1;justify-self:start}
-.print-social.instagram{grid-column:3;grid-row:1;justify-self:end}
+
+.phone-number{
+grid-column:2;
+grid-row:1;
+white-space:nowrap;
+}
+
+.print-social{
+display:flex!important;
+}
+
+.print-social.rubika{
+grid-column:1;
+grid-row:1;
+justify-self:start;
+}
+
+.print-social.instagram{
+grid-column:3;
+grid-row:1;
+justify-self:end;
+}
 }
 </style>
 </head>
+
 <body>
 
 <div class="toolbar">
@@ -80,32 +337,49 @@ direction:ltr;
 </div>
 
 <div class="sheet">
+
 <div class="header">
+
 <div class="header-side">
 <div class="field-row">
 <label>شماره فاکتور:</label>
 <input type="text" id="invoiceNumber">
 </div>
 </div>
+
 <div class="title-block">
 <h1>تبریز الکتریک</h1>
 <h2>فاکتور فروش</h2>
 </div>
+
 <div class="header-side">
 <div class="field-row">
 <label>تاریخ:</label>
 <input type="text" id="invoiceDate" placeholder="مثلاً 1404/06/21">
 </div>
 </div>
+
 </div>
 
 <div class="top-info">
 <div class="buyer-box">
 <h3>اطلاعات خریدار</h3>
+
 <div class="buyer-row">
-<div class="field-row"><label>نام خریدار:</label><input type="text" id="buyerName"></div>
-<div class="field-row"><label>تلفن خریدار:</label><input type="text" id="buyerPhone"></div>
-<div class="field-row"><label>آدرس:</label><input type="text" id="buyerAddress"></div>
+<div class="field-row">
+<label>نام خریدار:</label>
+<input type="text" id="buyerName">
+</div>
+
+<div class="field-row">
+<label>تلفن خریدار:</label>
+<input type="text" id="buyerPhone">
+</div>
+
+<div class="field-row">
+<label>آدرس:</label>
+<input type="text" id="buyerAddress">
+</div>
 </div>
 </div>
 </div>
@@ -123,6 +397,7 @@ direction:ltr;
 <th class="col-del" style="width:4%;"></th>
 </tr>
 </thead>
+
 <tbody id="itemsBody"></tbody>
 </table>
 
@@ -141,17 +416,22 @@ direction:ltr;
 </div>
 
 <div class="signatures">
-<div class="sign-box">امضا خریدار<div class="sign-line"></div></div>
-<div class="sign-box">امضا فروشنده<div class="sign-line"></div></div>
+<div class="sign-box">
+امضا خریدار
+<div class="sign-line"></div>
+</div>
+
+<div class="sign-box">
+امضا فروشنده
+<div class="sign-line"></div>
+</div>
 </div>
 
 <div class="footer-phone">
+
 <span class="print-social rubika" aria-hidden="true">
-<svg viewBox="0 0 24 24" fill="none">
-<path d="M5 4.5h14a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-7l-5.5 3v-3H5a2 2 0 0 1-2-2v-9a2 2 0 0 1 2-2Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
-<path d="M8 9h8M8 12.5h5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
-</svg>
-@tabrizelectric
+<img src="https://upload.wikimedia.org/wikipedia/commons/c/c0/Rubika_new_icon.png" alt="Rubika">
+<bdi class="handle" dir="ltr">@tabrizelectric</bdi>
 </span>
 
 <span class="phone-number">شماره تماس: 09367535766</span>
@@ -162,8 +442,9 @@ direction:ltr;
 <circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="2"/>
 <circle cx="17.5" cy="6.8" r="1.2" fill="currentColor"/>
 </svg>
-@tabriz.electric
+<bdi class="handle" dir="ltr">@tabriz.electric</bdi>
 </span>
+
 </div>
 </div>
 
@@ -177,9 +458,12 @@ return Math.round(x).toString().replace(/\B(?=(\d{3})+(?!\d))/g,",");
 
 function addRow(){
 rowCount++;
+
 const tbody=document.getElementById('itemsBody');
 const tr=document.createElement('tr');
+
 tr.dataset.id=rowCount;
+
 tr.innerHTML=`
 <td class="rowNum readonly">${tbody.children.length+1}</td>
 <td><input type="text" class="desc"></td>
@@ -190,8 +474,13 @@ tr.innerHTML=`
 <td class="total readonly">0</td>
 <td class="col-del"><button class="del-btn" onclick="deleteRow(this)">حذف</button></td>
 `;
+
 tbody.appendChild(tr);
-tr.querySelectorAll('.qty,.price,.discount').forEach(inp=>inp.addEventListener('input',()=>calcRow(tr)));
+
+tr.querySelectorAll('.qty,.price,.discount').forEach(inp=>{
+inp.addEventListener('input',()=>calcRow(tr));
+});
+
 calcRow(tr);
 }
 
@@ -199,11 +488,14 @@ function calcRow(tr){
 const qty=parseFloat(tr.querySelector('.qty').value)||0;
 const price=parseFloat(tr.querySelector('.price').value)||0;
 const discount=parseFloat(tr.querySelector('.discount').value)||0;
+
 const priceDisc=price-(price*discount/100);
 const total=priceDisc*qty;
+
 tr.querySelector('.priceDisc').textContent=numberWithCommas(priceDisc);
 tr.querySelector('.total').textContent=numberWithCommas(total);
 tr.querySelector('.total').dataset.raw=total;
+
 updateGrandTotal();
 }
 
@@ -221,22 +513,31 @@ tr.querySelector('.rowNum').textContent=i+1;
 
 function updateGrandTotal(){
 let sum=0;
+
 document.querySelectorAll('#itemsBody tr').forEach(tr=>{
 sum+=parseFloat(tr.querySelector('.total').dataset.raw||0);
 });
+
 document.getElementById('grandTotal').textContent=numberWithCommas(sum);
 }
 
 document.getElementById('addRowBtn').addEventListener('click',()=>addRow());
-document.getElementById('printBtn').addEventListener('click',()=>window.print());
+
+document.getElementById('printBtn').addEventListener('click',()=>{
+window.print();
+});
 
 document.getElementById('resetBtn').addEventListener('click',()=>{
 if(confirm('همه اطلاعات فرم پاک شود؟')){
+
 document.getElementById('itemsBody').innerHTML='';
+
 ['buyerName','buyerPhone','buyerAddress','invoiceNumber','invoiceDate','deliveredTo'].forEach(id=>{
 document.getElementById(id).value='';
 });
+
 rowCount=0;
+
 for(let i=0;i<7;i++)addRow();
 }
 });
@@ -247,5 +548,6 @@ document.getElementById('deliveredTo').value=this.value;
 
 for(let i=0;i<7;i++)addRow();
 </script>
+
 </body>
 </html>
