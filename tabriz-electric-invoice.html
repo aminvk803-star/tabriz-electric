@@ -46,17 +46,38 @@ td.readonly{background:#f2f4f7;font-weight:600}
 .signatures{display:flex;justify-content:space-between;margin-top:46px}
 .sign-box{text-align:center;font-weight:700;font-size:14px}
 .sign-line{margin-top:40px;border-top:1px solid #333;width:180px}
-.footer-phone{text-align:center;margin-top:30px;font-weight:700;font-size:15px;letter-spacing:1px}
+.footer-phone{text-align:center;margin-top:30px;font-weight:700;font-size:15px;letter-spacing:1px;position:relative}
+
+/* لوگوها فقط در چاپ */
+.print-social{
+display:none;
+position:absolute;
+top:50%;
+transform:translateY(-50%);
+align-items:center;
+gap:5px;
+font-size:10px;
+letter-spacing:0;
+font-weight:700;
+white-space:nowrap;
+color:#222;
+}
+.print-social svg{width:17px;height:17px;display:block}
+.print-social.instagram{right:0}
+.print-social.rubika{left:0}
+
 @media print{
 body{background:#fff;padding:0}
 .toolbar{display:none}
 .sheet{border:none;box-shadow:none}
 td.readonly{background:#fff!important}
 .del-btn,.col-del{display:none!important}
+.print-social{display:flex!important}
 }
 </style>
 </head>
 <body>
+
 <div class="toolbar">
 <button id="addRowBtn">+ افزودن ردیف</button>
 <button id="printBtn">چاپ / خروجی PDF</button>
@@ -64,6 +85,7 @@ td.readonly{background:#fff!important}
 </div>
 
 <div class="sheet">
+
 <div class="header">
 <div class="header-side">
 <div class="field-row">
@@ -71,10 +93,12 @@ td.readonly{background:#fff!important}
 <input type="text" id="invoiceNumber">
 </div>
 </div>
+
 <div class="title-block">
 <h1>تبریز الکتریک</h1>
 <h2>فاکتور فروش</h2>
 </div>
+
 <div class="header-side">
 <div class="field-row">
 <label>تاریخ:</label>
@@ -128,7 +152,28 @@ td.readonly{background:#fff!important}
 <div class="sign-box">امضا خریدار<div class="sign-line"></div></div>
 <div class="sign-box">امضا فروشنده<div class="sign-line"></div></div>
 </div>
-<div class="footer-phone">شماره تماس: 09367535766</div>
+
+<div class="footer-phone">
+شماره تماس: 09367535766
+
+<span class="print-social rubika" aria-hidden="true">
+<svg viewBox="0 0 24 24" fill="none">
+<path d="M5 4.5h14a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-7l-5.5 3v-3H5a2 2 0 0 1-2-2v-9a2 2 0 0 1 2-2Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+<path d="M8 9h8M8 12.5h5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+</svg>
+@tabrizelectric
+</span>
+
+<span class="print-social instagram" aria-hidden="true">
+<svg viewBox="0 0 24 24" fill="none">
+<rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="2"/>
+<circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="2"/>
+<circle cx="17.5" cy="6.8" r="1.2" fill="currentColor"/>
+</svg>
+@tabriz.electric
+</span>
+</div>
+
 </div>
 
 <script>
@@ -214,5 +259,6 @@ document.getElementById('deliveredTo').value=this.value;
 
 for(let i=0;i<7;i++)addRow();
 </script>
+
 </body>
 </html>
