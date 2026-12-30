@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="fa" dir="rtl">
 <head>
@@ -55,8 +54,9 @@ section{padding:55px 0}
 .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
 .product{background:#1d2022;border:1px solid #303336;border-radius:12px;overflow:hidden;transition:.2s}
 .product:hover{border-color:#98723a;transform:translateY(-2px)}
-.visual{height:155px;display:grid;place-items:center;background:radial-gradient(ellipse,#403326,#202224 68%)}
-.visual span{font-size:55px;color:var(--gold2);text-shadow:0 0 30px #d6a64d55}
+.visual{height:165px;display:grid;place-items:center;background:radial-gradient(ellipse,#403326,#202224 68%);overflow:hidden}
+.visual img{width:100%;height:100%;object-fit:contain;padding:8px}
+.visual .symbol{font-size:55px;color:var(--gold2);text-shadow:0 0 30px #d6a64d55}
 .pbody{padding:14px}
 .tag{font-size:10px;color:var(--gold2)}
 .pbody h3{font-size:14px;margin:4px 0}
@@ -96,7 +96,7 @@ footer{background:#090a0b;border-top:1px solid #292a2c;padding:35px 0 16px}
 .hero h1{font-size:35px}
 section{padding:42px 0}
 .grid{gap:8px}
-.visual{height:110px}
+.visual{height:120px}
 .pbody{padding:10px}
 .pbody h3{font-size:12px}
 .pbody p{font-size:10px}
@@ -110,6 +110,7 @@ section{padding:42px 0}
 </head>
 <body>
 <div class="top"><div class="wrap"><span>مرکز تخصصی پخش و فروش لوازم الکتریکی و روشنایی</span><span>تبریز • دفتر فروش</span></div></div>
+
 <header>
 <div class="wrap nav">
 <a class="brand" href="#"><span class="logo">TE</span><span><b>تبریز الکتریک</b><small>TABRIZ ELECTRIC</small></span></a>
@@ -120,6 +121,7 @@ section{padding:42px 0}
 <button class="menu" id="menu">☰</button>
 </div>
 </header>
+
 <main>
 <section class="hero" id="home">
 <div class="wrap heroGrid">
@@ -127,11 +129,15 @@ section{padding:42px 0}
 <div class="eyebrow">انتخاب حرفه‌ای برای روشنایی و تجهیزات برق</div>
 <h1>کیفیت و اطمینان،<br><span>در مسیر روشنایی</span></h1>
 <p>تبریز الکتریک؛ مرکز تخصصی پخش و فروش لوازم الکتریکی و روشنایی در تبریز. برای دریافت قیمت روز و ثبت سفارش با دفتر فروش در ارتباط باشید.</p>
-<div class="actions"><a class="btn" href="#products">مشاهده محصولات ←</a><a class="btn outline" href="tel:09367535766">تماس و ثبت سفارش</a></div>
+<div class="actions">
+<a class="btn" href="#products">مشاهده محصولات ←</a>
+<a class="btn outline" href="tel:09367535766">تماس و ثبت سفارش</a>
+</div>
 </div>
 <div class="art"><div class="orb"></div></div>
 </div>
 </section>
+
 <section id="categories">
 <div class="wrap">
 <div class="head"><div class="eyebrow">دسته‌بندی محصولات</div><h2>محصولات مورد نیازتان را پیدا کنید</h2></div>
@@ -143,9 +149,14 @@ section{padding:42px 0}
 </div>
 </div>
 </section>
+
 <section class="products" id="products">
 <div class="wrap">
-<div class="head"><div class="eyebrow">ویترین فروشگاه</div><h2>محصولات تبریز الکتریک</h2><p>برای قیمت روز و موجودی با فروشگاه تماس بگیرید.</p></div>
+<div class="head">
+<div class="eyebrow">ویترین فروشگاه</div>
+<h2>محصولات تبریز الکتریک</h2>
+<p>برای قیمت روز و موجودی با فروشگاه تماس بگیرید.</p>
+</div>
 <div class="tools">
 <input class="search" id="search" placeholder="جست‌وجوی نام محصول یا برند…">
 <div class="filters">
@@ -156,77 +167,11 @@ section{padding:42px 0}
 <button class="filter" data-filter="ventilation">تهویه</button>
 </div>
 </div>
-<div class="grid" id="grid">
-
-<!-- پروژکتور ۳۰ وات پرتو نور توس -->
-<article class="product" data-cat="lighting" data-name="پروژکتور ۳۰ وات پرتو نور توس">
-<div class="visual"><span>✧</span></div><div class="pbody"><span class="tag">پروژکتور و روشنایی</span><h3>پروژکتور ۳۰ وات پرتو نور توس</h3><p>توان ۳۰ وات • مهتابی، روز و آفتابی</p><div class="bottom"><span class="price">تماس با فروشگاه</span><a class="order" href="#">تماس با فروشگاه</a></div></div>
-</article>
-
-<!-- پروژکتور هانیس -->
-<article class="product" data-cat="lighting" data-name="پروژکتور هانیس ۳۰ وات"><div class="visual"><span>✧</span></div><div class="pbody"><span class="tag">پروژکتور هانیس</span><h3>پروژکتور هانیس ۳۰ وات</h3><p>مهتابی، روز و آفتابی</p><div class="bottom"><span class="price">تماس با فروشگاه</span><a class="order" href="#">تماس با فروشگاه</a></div></div></article>
-<article class="product" data-cat="lighting" data-name="پروژکتور هانیس ۵۰ وات"><div class="visual"><span>✧</span></div><div class="pbody"><span class="tag">پروژکتور هانیس</span><h3>پروژکتور هانیس ۵۰ وات</h3><p>مهتابی، روز و آفتابی</p><div class="bottom"><span class="price">تماس با فروشگاه</span><a class="order" href="#">تماس با فروشگاه</a></div></div></article>
-<article class="product" data-cat="lighting" data-name="پروژکتور هانیس ۷۵ وات"><div class="visual"><span>✧</span></div><div class="pbody"><span class="tag">پروژکتور هانیس</span><h3>پروژکتور هانیس ۷۵ وات</h3><p>مهتابی، روز و آفتابی</p><div class="bottom"><span class="price">تماس با فروشگاه</span><a class="order" href="#">تماس با فروشگاه</a></div></div></article>
-<article class="product" data-cat="lighting" data-name="پروژکتور هانیس ۱۰۰ وات"><div class="visual"><span>✧</span></div><div class="pbody"><span class="tag">پروژکتور هانیس</span><h3>پروژکتور هانیس ۱۰۰ وات</h3><p>مهتابی، روز و آفتابی</p><div class="bottom"><span class="price">تماس با فروشگاه</span><a class="order" href="#">تماس با فروشگاه</a></div></div></article>
-<article class="product" data-cat="lighting" data-name="پروژکتور هانیس ۱۵۰ وات"><div class="visual"><span>✧</span></div><div class="pbody"><span class="tag">پروژکتور هانیس</span><h3>پروژکتور هانیس ۱۵۰ وات</h3><p>مهتابی، روز و آفتابی</p><div class="bottom"><span class="price">تماس با فروشگاه</span><a class="order" href="#">تماس با فروشگاه</a></div></div></article>
-<article class="product" data-cat="lighting" data-name="پروژکتور هانیس ۲۰۰ وات"><div class="visual"><span>✧</span></div><div class="pbody"><span class="tag">پروژکتور هانیس</span><h3>پروژکتور هانیس ۲۰۰ وات</h3><p>مهتابی، روز و آفتابی</p><div class="bottom"><span class="price">تماس با فروشگاه</span><a class="order" href="#">تماس با فروشگاه</a></div></div></article>
-<article class="product" data-cat="lighting" data-name="پروژکتور هانیس ۳۰۰ وات"><div class="visual"><span>✧</span></div><div class="pbody"><span class="tag">پروژکتور هانیس</span><h3>پروژکتور هانیس ۳۰۰ وات</h3><p>مهتابی، روز و آفتابی</p><div class="bottom"><span class="price">تماس با فروشگاه</span><a class="order" href="#">تماس با فروشگاه</a></div></div></article>
-
-<!-- اکو هانیس شیشه‌ای -->
-<article class="product" data-cat="lighting" data-name="اکو هانیس شیشه‌ای ۵۰ وات"><div class="visual"><span>◉</span></div><div class="pbody"><span class="tag">اکو هانیس شیشه‌ای</span><h3>اکو هانیس شیشه‌ای ۵۰ وات</h3><p>مدل شیشه‌ای</p><div class="bottom"><span class="price">تماس با فروشگاه</span><a class="order" href="#">تماس با فروشگاه</a></div></div></article>
-<article class="product" data-cat="lighting" data-name="اکو هانیس شیشه‌ای ۱۰۰ وات"><div class="visual"><span>◉</span></div><div class="pbody"><span class="tag">اکو هانیس شیشه‌ای</span><h3>اکو هانیس شیشه‌ای ۱۰۰ وات</h3><p>مدل شیشه‌ای</p><div class="bottom"><span class="price">تماس با فروشگاه</span><a class="order" href="#">تماس با فروشگاه</a></div></div></article>
-
-<!-- رشد گیاه -->
-<article class="product" data-cat="lighting" data-name="پروژکتور رشد گیاه ۳۰ وات"><div class="visual"><span>✧</span></div><div class="pbody"><span class="tag">رشد گیاه</span><h3>پروژکتور رشد گیاه ۳۰ وات</h3><p>روشنایی تخصصی رشد گیاه</p><div class="bottom"><span class="price">تماس با فروشگاه</span><a class="order" href="#">تماس با فروشگاه</a></div></div></article>
-<article class="product" data-cat="lighting" data-name="پروژکتور رشد گیاه ۵۰ وات"><div class="visual"><span>✧</span></div><div class="pbody"><span class="tag">رشد گیاه</span><h3>پروژکتور رشد گیاه ۵۰ وات</h3><p>روشنایی تخصصی رشد گیاه</p><div class="bottom"><span class="price">تماس با فروشگاه</span><a class="order" href="#">تماس با فروشگاه</a></div></div></article>
-
-<!-- فتوسل‌دار، بدون تایمر -->
-<article class="product" data-cat="lighting" data-name="پروژکتور فتوسل‌دار ۵۰ وات"><div class="visual"><span>☼</span></div><div class="pbody"><span class="tag">فتوسل‌دار</span><h3>پروژکتور فتوسل‌دار ۵۰ وات</h3><p>بدون تایمر</p><div class="bottom"><span class="price">تماس با فروشگاه</span><a class="order" href="#">تماس با فروشگاه</a></div></div></article>
-<article class="product" data-cat="lighting" data-name="پروژکتور فتوسل‌دار ۱۰۰ وات"><div class="visual"><span>☼</span></div><div class="pbody"><span class="tag">فتوسل‌دار</span><h3>پروژکتور فتوسل‌دار ۱۰۰ وات</h3><p>بدون تایمر</p><div class="bottom"><span class="price">تماس با فروشگاه</span><a class="order" href="#">تماس با فروشگاه</a></div></div></article>
-
-<!-- هامون -->
-<article class="product" data-cat="lighting" data-name="پروژکتور هامون ۱۰ وات"><div class="visual"><span>✧</span></div><div class="pbody"><span class="tag">پروژکتور هامون</span><h3>پروژکتور هامون ۱۰ وات</h3><p>پروژکتور روشنایی هامون</p><div class="bottom"><span class="price">تماس با فروشگاه</span><a class="order" href="#">تماس با فروشگاه</a></div></div></article>
-<article class="product" data-cat="lighting" data-name="پروژکتور هامون ۲۰ وات"><div class="visual"><span>✧</span></div><div class="pbody"><span class="tag">پروژکتور هامون</span><h3>پروژکتور هامون ۲۰ وات</h3><p>پروژکتور روشنایی هامون</p><div class="bottom"><span class="price">تماس با فروشگاه</span><a class="order" href="#">تماس با فروشگاه</a></div></div></article>
-<article class="product" data-cat="lighting" data-name="پروژکتور هامون ۴۰ وات"><div class="visual"><span>✧</span></div><div class="pbody"><span class="tag">پروژکتور هامون</span><h3>پروژکتور هامون ۴۰ وات</h3><p>پروژکتور روشنایی هامون</p><div class="bottom"><span class="price">تماس با فروشگاه</span><a class="order" href="#">تماس با فروشگاه</a></div></div></article>
-<article class="product" data-cat="lighting" data-name="پروژکتور هامون ۸۰ وات"><div class="visual"><span>✧</span></div><div class="pbody"><span class="tag">پروژکتور هامون</span><h3>پروژکتور هامون ۸۰ وات</h3><p>پروژکتور روشنایی هامون</p><div class="bottom"><span class="price">تماس با فروشگاه</span><a class="order" href="#">تماس با فروشگاه</a></div></div></article>
-
-<!-- چراغ خیابانی هرمز -->
-<article class="product" data-cat="lighting" data-name="چراغ خیابانی هرمز ۲۰ وات"><div class="visual"><span>☼</span></div><div class="pbody"><span class="tag">چراغ خیابانی هرمز</span><h3>چراغ خیابانی هرمز ۲۰ وات</h3><p>روشنایی معابر</p><div class="bottom"><span class="price">تماس با فروشگاه</span><a class="order" href="#">تماس با فروشگاه</a></div></div></article>
-<article class="product" data-cat="lighting" data-name="چراغ خیابانی هرمز ۳۰ وات"><div class="visual"><span>☼</span></div><div class="pbody"><span class="tag">چراغ خیابانی هرمز</span><h3>چراغ خیابانی هرمز ۳۰ وات</h3><p>روشنایی معابر</p><div class="bottom"><span class="price">تماس با فروشگاه</span><a class="order" href="#">تماس با فروشگاه</a></div></div></article>
-<article class="product" data-cat="lighting" data-name="چراغ خیابانی هرمز ۵۰ وات"><div class="visual"><span>☼</span></div><div class="pbody"><span class="tag">چراغ خیابانی هرمز</span><h3>چراغ خیابانی هرمز ۵۰ وات</h3><p>روشنایی معابر</p><div class="bottom"><span class="price">تماس با فروشگاه</span><a class="order" href="#">تماس با فروشگاه</a></div></div></article>
-<article class="product" data-cat="lighting" data-name="چراغ خیابانی هرمز ۷۵ وات"><div class="visual"><span>☼</span></div><div class="pbody"><span class="tag">چراغ خیابانی هرمز</span><h3>چراغ خیابانی هرمز ۷۵ وات</h3><p>روشنایی معابر</p><div class="bottom"><span class="price">تماس با فروشگاه</span><a class="order" href="#">تماس با فروشگاه</a></div></div></article>
-<article class="product" data-cat="lighting" data-name="چراغ خیابانی هرمز ۱۰۰ وات"><div class="visual"><span>☼</span></div><div class="pbody"><span class="tag">چراغ خیابانی هرمز</span><h3>چراغ خیابانی هرمز ۱۰۰ وات</h3><p>روشنایی معابر</p><div class="bottom"><span class="price">تماس با فروشگاه</span><a class="order" href="#">تماس با فروشگاه</a></div></div></article>
-<article class="product" data-cat="lighting" data-name="چراغ خیابانی هرمز ۱۲۵ وات"><div class="visual"><span>☼</span></div><div class="pbody"><span class="tag">چراغ خیابانی هرمز</span><h3>چراغ خیابانی هرمز ۱۲۵ وات</h3><p>روشنایی معابر</p><div class="bottom"><span class="price">تماس با فروشگاه</span><a class="order" href="#">تماس با فروشگاه</a></div></div></article>
-<article class="product" data-cat="lighting" data-name="چراغ خیابانی هرمز ۱۵۰ وات"><div class="visual"><span>☼</span></div><div class="pbody"><span class="tag">چراغ خیابانی هرمز</span><h3>چراغ خیابانی هرمز ۱۵۰ وات</h3><p>روشنایی معابر</p><div class="bottom"><span class="price">تماس با فروشگاه</span><a class="order" href="#">تماس با فروشگاه</a></div></div></article>
-<article class="product" data-cat="lighting" data-name="چراغ خیابانی هرمز ۲۰۰ وات"><div class="visual"><span>☼</span></div><div class="pbody"><span class="tag">چراغ خیابانی هرمز</span><h3>چراغ خیابانی هرمز ۲۰۰ وات</h3><p>روشنایی معابر</p><div class="bottom"><span class="price">تماس با فروشگاه</span><a class="order" href="#">تماس با فروشگاه</a></div></div></article>
-<article class="product" data-cat="lighting" data-name="چراغ خیابانی هرمز ۲۵۰ وات"><div class="visual"><span>☼</span></div><div class="pbody"><span class="tag">چراغ خیابانی هرمز</span><h3>چراغ خیابانی هرمز ۲۵۰ وات</h3><p>روشنایی معابر</p><div class="bottom"><span class="price">تماس با فروشگاه</span><a class="order" href="#">تماس با فروشگاه</a></div></div></article>
-<article class="product" data-cat="lighting" data-name="چراغ خیابانی هرمز ۳۰۰ وات"><div class="visual"><span>☼</span></div><div class="pbody"><span class="tag">چراغ خیابانی هرمز</span><h3>چراغ خیابانی هرمز ۳۰۰ وات</h3><p>روشنایی معابر</p><div class="bottom"><span class="price">تماس با فروشگاه</span><a class="order" href="#">تماس با فروشگاه</a></div></div></article>
-<article class="product" data-cat="lighting" data-name="چراغ خیابانی هرمز ۳۵۰ وات"><div class="visual"><span>☼</span></div><div class="pbody"><span class="tag">چراغ خیابانی هرمز</span><h3>چراغ خیابانی هرمز ۳۵۰ وات</h3><p>روشنایی معابر</p><div class="bottom"><span class="price">تماس با فروشگاه</span><a class="order" href="#">تماس با فروشگاه</a></div></div></article>
-
-<!-- چراغ سوله‌ای هنگام -->
-<article class="product" data-cat="lighting" data-name="چراغ سوله‌ای هنگام ۱۰۰ وات"><div class="visual"><span>◉</span></div><div class="pbody"><span class="tag">چراغ سوله‌ای هنگام</span><h3>چراغ سوله‌ای هنگام ۱۰۰ وات</h3><p>مناسب فضاهای صنعتی</p><div class="bottom"><span class="price">تماس با فروشگاه</span><a class="order" href="#">تماس با فروشگاه</a></div></div></article>
-<article class="product" data-cat="lighting" data-name="چراغ سوله‌ای هنگام ۱۵۰ وات"><div class="visual"><span>◉</span></div><div class="pbody"><span class="tag">چراغ سوله‌ای هنگام</span><h3>چراغ سوله‌ای هنگام ۱۵۰ وات</h3><p>مناسب فضاهای صنعتی</p><div class="bottom"><span class="price">تماس با فروشگاه</span><a class="order" href="#">تماس با فروشگاه</a></div></div></article>
-<article class="product" data-cat="lighting" data-name="چراغ سوله‌ای هنگام ۲۰۰ وات"><div class="visual"><span>◉</span></div><div class="pbody"><span class="tag">چراغ سوله‌ای هنگام</span><h3>چراغ سوله‌ای هنگام ۲۰۰ وات</h3><p>مناسب فضاهای صنعتی</p><div class="bottom"><span class="price">تماس با فروشگاه</span><a class="order" href="#">تماس با فروشگاه</a></div></div></article>
-<article class="product" data-cat="lighting" data-name="چراغ سوله‌ای هنگام ۳۰۰ وات"><div class="visual"><span>◉</span></div><div class="pbody"><span class="tag">چراغ سوله‌ای هنگام</span><h3>چراغ سوله‌ای هنگام ۳۰۰ وات</h3><p>مناسب فضاهای صنعتی</p><div class="bottom"><span class="price">تماس با فروشگاه</span><a class="order" href="#">تماس با فروشگاه</a></div></div></article>
-
-<!-- چراغ لیراپ -->
-<article class="product" data-cat="lighting" data-name="چراغ لیراپ ۱۵ وات"><div class="visual"><span>✧</span></div><div class="pbody"><span class="tag">چراغ لیراپ</span><h3>چراغ لیراپ ۱۵ وات</h3><p>چراغ روشنایی لیراپ</p><div class="bottom"><span class="price">تماس با فروشگاه</span><a class="order" href="#">تماس با فروشگاه</a></div></div></article>
-<article class="product" data-cat="lighting" data-name="چراغ لیراپ ۲۰ وات"><div class="visual"><span>✧</span></div><div class="pbody"><span class="tag">چراغ لیراپ</span><h3>چراغ لیراپ ۲۰ وات</h3><p>چراغ روشنایی لیراپ</p><div class="bottom"><span class="price">تماس با فروشگاه</span><a class="order" href="#">تماس با فروشگاه</a></div></div></article>
-<article class="product" data-cat="lighting" data-name="چراغ لیراپ ۳۰ وات"><div class="visual"><span>✧</span></div><div class="pbody"><span class="tag">چراغ لیراپ</span><h3>چراغ لیراپ ۳۰ وات</h3><p>چراغ روشنایی لیراپ</p><div class="bottom"><span class="price">تماس با فروشگاه</span><a class="order" href="#">تماس با فروشگاه</a></div></div></article>
-<article class="product" data-cat="lighting" data-name="چراغ لیراپ ۴۰ وات"><div class="visual"><span>✧</span></div><div class="pbody"><span class="tag">چراغ لیراپ</span><h3>چراغ لیراپ ۴۰ وات</h3><p>چراغ روشنایی لیراپ</p><div class="bottom"><span class="price">تماس با فروشگاه</span><a class="order" href="#">تماس با فروشگاه</a></div></div></article>
-
-<!-- سایر محصولات -->
-<article class="product" data-cat="hose" data-name="ریسه شلنگی افروغ گستر"><div class="visual"><span>〰</span></div><div class="pbody"><span class="tag">ریسه و نورپردازی</span><h3>ریسه شلنگی افروغ گستر</h3><p>مناسب نورپردازی و پروژه‌های روشنایی</p><div class="bottom"><span class="price">تماس با فروشگاه</span><a class="order" href="#">تماس با فروشگاه</a></div></div></article>
-<article class="product" data-cat="electrical" data-name="فیوز مینیاتوری فراز"><div class="visual"><span>ϟ</span></div><div class="pbody"><span class="tag">تجهیزات حفاظتی</span><h3>فیوز مینیاتوری فراز</h3><p>تجهیزات حفاظتی مدار و تابلو برق</p><div class="bottom"><span class="price">تماس با فروشگاه</span><a class="order" href="#">تماس با فروشگاه</a></div></div></article>
-<article class="product" data-cat="ventilation" data-name="هواکش دمنده"><div class="visual"><span>◉</span></div><div class="pbody"><span class="tag">تهویه</span><h3>هواکش دمنده</h3><p>راهکارهای تهویه برای فضاهای مختلف</p><div class="bottom"><span class="price">تماس با فروشگاه</span><a class="order" href="#">تماس با فروشگاه</a></div></div></article>
-<article class="product" data-cat="lighting" data-name="لامپ و چراغ روشنایی"><div class="visual"><span>✧</span></div><div class="pbody"><span class="tag">روشنایی</span><h3>لامپ و چراغ روشنایی</h3><p>انتخابی متنوع برای روشنایی محیط</p><div class="bottom"><span class="price">تماس با فروشگاه</span><a class="order" href="#">تماس با فروشگاه</a></div></div></article>
-<article class="product" data-cat="lighting" data-name="پنل و چراغ سقفی"><div class="visual"><span>◌</span></div><div class="pbody"><span class="tag">روشنایی</span><h3>پنل و چراغ سقفی</h3><p>مناسب فضاهای مسکونی و تجاری</p><div class="bottom"><span class="price">تماس با فروشگاه</span><a class="order" href="#">تماس با فروشگاه</a></div></div></article>
-<article class="product" data-cat="electrical" data-name="کلید و پریز و ملزومات برق"><div class="visual"><span>▣</span></div><div class="pbody"><span class="tag">ملزومات الکتریکی</span><h3>کلید و پریز و ملزومات برق</h3><p>ملزومات نصب و سیم‌کشی</p><div class="bottom"><span class="price">تماس با فروشگاه</span><a class="order" href="#">تماس با فروشگاه</a></div></div></article>
-
-</div>
+<div class="grid" id="grid"></div>
 <div class="empty" id="empty">محصولی با این مشخصات پیدا نشد.</div>
 </div>
 </section>
+
 <section id="about">
 <div class="wrap">
 <div class="head"><div class="eyebrow">همراه مطمئن خرید شما</div><h2>چرا تبریز الکتریک؟</h2></div>
@@ -237,43 +182,157 @@ section{padding:42px 0}
 </div>
 </div>
 </section>
-<div class="wrap"><div class="cta"><div><h2>برای دریافت قیمت روز آماده‌اید؟</h2><p>با دفتر فروش تماس بگیرید تا برای انتخاب و ثبت سفارش راهنمایی‌تان کنیم.</p></div><a class="btn" href="tel:09367535766">تماس با دفتر فروش</a></div></div>
+
+<div class="wrap">
+<div class="cta">
+<div><h2>برای دریافت قیمت روز آماده‌اید؟</h2><p>با دفتر فروش تماس بگیرید تا برای انتخاب و ثبت سفارش راهنمایی‌تان کنیم.</p></div>
+<a class="btn" href="tel:09367535766">تماس با دفتر فروش</a>
+</div>
+</div>
 </main>
+
 <footer id="contact">
 <div class="wrap">
 <div class="foot">
-<div><a class="brand" href="#"><span class="logo">TE</span><span><b>تبریز الکتریک</b><small>TABRIZ ELECTRIC</small></span></a><p>مرکز تخصصی پخش و فروش لوازم الکتریکی و روشنایی در تبریز.</p><div class="social"><a href="https://www.instagram.com/tabriz.electric" target="_blank">اینستاگرام</a><a href="https://rubika.ir/tabrizelectric" target="_blank">روبیکا</a></div></div>
+<div>
+<a class="brand" href="#"><span class="logo">TE</span><span><b>تبریز الکتریک</b><small>TABRIZ ELECTRIC</small></span></a>
+<p>مرکز تخصصی پخش و فروش لوازم الکتریکی و روشنایی در تبریز.</p>
+<div class="social">
+<a href="https://www.instagram.com/tabriz.electric" target="_blank" rel="noopener">اینستاگرام</a>
+<a href="https://rubika.ir/tabrizelectric" target="_blank" rel="noopener">روبیکا</a>
+</div>
+</div>
 <div><h4>دسترسی سریع</h4><a href="#categories">دسته‌بندی محصولات</a><a href="#products">محصولات</a><a href="#about">درباره تبریز الکتریک</a></div>
-<div><h4>ارتباط با دفتر فروش</h4><a href="tel:09367535766">پور جعفریان: 0936 753 5766</a><a href="tel:09147565956">کوهی: 0914 756 5956</a><a href="tel:09331985703">دانشور: 0933 198 5703</a><p>تبریز، خیابان فردوسی</p></div>
+<div>
+<h4>ارتباط با دفتر فروش</h4>
+<a href="tel:09367535766">پور جعفریان: 0936 753 5766</a>
+<a href="tel:09147565956">کوهی: 0914 756 5956</a>
+<a href="tel:09331985703">دانشور: 0933 198 5703</a>
+<p>تبریز، خیابان فردوسی</p>
+</div>
 </div>
 <div class="copy">© تمامی حقوق این وب‌سایت متعلق به تبریز الکتریک است.</div>
 </div>
 </footer>
+
 <script>
+const products=[];
+
+function add(title,category='lighting',group='محصولات روشنایی',desc='برای اطلاع از رنگ‌بندی و مشخصات با فروشگاه تماس بگیرید.',image='',symbol='✧'){
+products.push({title,category,group,desc,image,symbol});
+}
+
+add('پروژکتور ۳۰ وات پرتو نور توس','lighting','پرتو نور توس','توان ۳۰ وات • مهتابی، روز و آفتابی');
+
+[30,50,75,100,150,200,300].forEach(w=>
+add(`پروژکتور هانیس ${w} وات`,'lighting','پروژکتور هانیس','مهتابی، روز و آفتابی')
+);
+
+[50,100].forEach(w=>
+add(`اکو هانیس شیشه‌ای ${w} وات`,'lighting','اکو هانیس شیشه‌ای','مدل شیشه‌ای','', '◉')
+);
+
+[30,50].forEach(w=>
+add(`پروژکتور رشد گیاه ${w} وات`,'lighting','رشد گیاه','روشنایی تخصصی رشد گیاه')
+);
+
+[50,100].forEach(w=>
+add(`پروژکتور فتوسل‌دار ${w} وات`,'lighting','فتوسل‌دار','مدل فتوسل‌دار • بدون تایمر','', '☼')
+);
+
+[10,20,40,80].forEach(w=>
+add(`پروژکتور هامون معمولی ${w} وات`,'lighting','هامون معمولی','رنگ نور: مهتابی، روز و آفتابی','assets/hamoon-normal-from-pdf-trim.jpg')
+);
+
+[10,20,40,80].forEach(w=>
+add(`پروژکتور هامون رنگی ${w} وات`,'lighting','هامون رنگی','مدل رنگی','assets/hamoon-colored-from-pdf-trim.jpg')
+);
+
+[20,30,50,75,100,125,150,200,250,300,350].forEach(w=>
+add(`چراغ خیابانی هرمز ${w} وات`,'lighting','چراغ خیابانی هرمز','روشنایی معابر','', '☼')
+);
+
+[100,150,200,300].forEach(w=>
+add(`چراغ سوله‌ای هنگام ${w} وات`,'lighting','چراغ سوله‌ای هنگام','مناسب فضاهای صنعتی','', '◉')
+);
+
+[15,20,30,40].forEach(w=>
+add(`چراغ لیراپ ${w} وات`,'lighting','چراغ لیراپ')
+);
+
+add('ریسه شلنگی افروغ گستر','hose','ریسه و نورپردازی','مناسب نورپردازی و پروژه‌های روشنایی','', '〰');
+add('فیوز مینیاتوری فراز','electrical','تجهیزات حفاظتی','تجهیزات حفاظتی مدار و تابلو برق','', 'ϟ');
+add('هواکش دمنده','ventilation','تهویه','راهکارهای تهویه برای فضاهای مختلف','', '◉');
+add('لامپ و چراغ روشنایی','lighting','روشنایی','انتخابی متنوع برای روشنایی محیط');
+add('پنل و چراغ سقفی','lighting','روشنایی','مناسب فضاهای مسکونی و تجاری','', '◌');
+add('کلید و پریز و ملزومات برق','electrical','ملزومات الکتریکی','ملزومات نصب و سیم‌کشی','', '▣');
+
+const grid=document.getElementById('grid');
+
+products.forEach(p=>{
+const card=document.createElement('article');
+card.className='product';
+card.dataset.cat=p.category;
+card.dataset.name=p.title;
+
+const visual=p.image
+? `<img src="${p.image}" alt="${p.group}" loading="lazy">`
+: `<span class="symbol">${p.symbol}</span>`;
+
+card.innerHTML=`
+<div class="visual">${visual}</div>
+<div class="pbody">
+<span class="tag">${p.group}</span>
+<h3>${p.title}</h3>
+<p>${p.desc}</p>
+<div class="bottom">
+<span class="price">تماس با فروشگاه</span>
+<a class="order" href="#">تماس با فروشگاه</a>
+</div>
+</div>`;
+
+grid.appendChild(card);
+});
+
 const nav=document.getElementById('links');
 document.getElementById('menu').onclick=()=>nav.classList.toggle('open');
 nav.querySelectorAll('a').forEach(a=>a.onclick=()=>nav.classList.remove('open'));
+
 let category='all';
 const cards=[...document.querySelectorAll('.product')];
 const search=document.getElementById('search');
+
 function apply(){
-const q=search.value.trim().toLowerCase();let n=0;
+const q=search.value.trim().toLowerCase();
+let n=0;
+
 cards.forEach(c=>{
 const ok=(category==='all'||c.dataset.cat===category)&&c.dataset.name.toLowerCase().includes(q);
-c.style.display=ok?'':'none';if(ok)n++;
+c.style.display=ok?'':'none';
+if(ok)n++;
 });
+
 document.getElementById('empty').style.display=n?'none':'block';
 }
+
 document.querySelectorAll('.filter').forEach(b=>b.onclick=()=>{
 document.querySelector('.filter.active').classList.remove('active');
-b.classList.add('active');category=b.dataset.filter;apply();
+b.classList.add('active');
+category=b.dataset.filter;
+apply();
 });
+
 document.querySelectorAll('.cat').forEach(c=>c.onclick=()=>{
 category=c.dataset.cat;
-document.querySelectorAll('.filter').forEach(b=>b.classList.toggle('active',b.dataset.filter===category));
-apply();location.hash='products';
+document.querySelectorAll('.filter').forEach(b=>
+b.classList.toggle('active',b.dataset.filter===category)
+);
+apply();
+location.hash='products';
 });
+
 search.oninput=apply;
+
 document.querySelectorAll('.order').forEach(a=>a.onclick=e=>{
 e.preventDefault();
 const name=a.closest('.product').querySelector('h3').textContent;
